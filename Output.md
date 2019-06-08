@@ -44,6 +44,7 @@ This node consists of id, name plus standart text graphics and position plus sta
 ## Arcs in PNML
 The function ```pnmlBuilder.buildPnml(modelName, places, transitions, tokenColors)``` calls ```buildArc()``` on each of the transitions arcs, building a node in the pnml data structure.
 This node consists of id, source, target, name plus standart text graphics and position plus standart graphics.
+The token colors an arc should allow to fire are speciefied in ```<colors\>``` and depend on the Data Class the source or target Place has as precondition.
 
 ```xml
    <arc id="..." source="..." target="...">
