@@ -26,7 +26,9 @@ For the Postconditions of a fragment we have to look at all the Data Objects, th
 ```parseNextNode()``` then calls ```getDataInputs()``` and ```getDataOutputs()```.
 These functions save all Data Objects having a reference to or from the node.
 
-When ```parseNextNode()``` terminates, ```calculatePreAndPostConditions()``` compares the incoming and outgoing Data Objects and saves the Pre and Postconditions as a result.
+When ```parseNextNode()``` terminates, ```calculatePreAndPostConditions()``` compares the incoming and outgoing Data Objects and saves the Pre and Postconditions as a result. 
+The Preconditions are all those Data Objects resulting of ```getDataInputs()``` without being one of the results of ```getDataOutputs()```.
+The Postconditions are all those Data Objects resulting of ```getDataOutputs()``` without being one of the results of  ```getDataInputs()```.
 
 ### Creating Arcs and Joins
 Since for every Precondition and Postcondition an arc from and to the certain place is needed. they to have to be created. The Problem is that two or more different states of one data class in the pre or postconditions should behave like a logic or condition. Therefore we need to check this and eventually implement a logical XOR-Join for some preconditions and XOR-Split for some postconditions. This contains creating an additional place, for each affected precondition an additional transition and arcs between them.
