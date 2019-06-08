@@ -10,7 +10,7 @@ A fragment in Gryphon is saved having a ```"name"```, ```"preconditions"``` and 
 ```
 
 ## Abstraction into Transitions
-The function ```getTransitions()``` creates for each of these fragments a new transition object from the Class ```transition.js``` with and id, graphics, the transitions name as ```"name"```.
+The function ```getTransitions()``` creates for each of these fragments a new transition object from the Class ```transition.js``` with id, graphics, the transitions name set to ```"name"```.
 
 ## Logic Implementation
 
