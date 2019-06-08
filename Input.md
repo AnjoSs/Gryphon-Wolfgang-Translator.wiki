@@ -1,0 +1,30 @@
+## Gryphons memory structure
+
+Gryphons memory structure consists of a JSON file. This is created by exporting a Case Model in Gryphon.
+
+***insert image here***
+
+This JSON file has the following structure:
+
+```json
+{
+  "terminationconditions": [],
+  "fragments": [],
+  "_id": "5cebb27457b828002140f776",
+  "name": "...",
+  "description": "",
+  "revision": 2,
+  "startconditions": [],
+  "domainmodel": {
+    "_id": "5cebb27457b828002140f777",
+    "dataclasses": [],
+    "revision": 15,
+    "name": "...",
+  },
+}
+```
+
+Of special interest are the name, the dataclasses in the domainmodel and the fragments. These data structures will be shown in the according chapters for translating [Data Classes](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Data-Objects) and [Fragments](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Fragments)
+
+### XML in JSON
+In the fragments and data classes their models describing their structure are saved. These models are described in XML. This leads to the necessity of parsing it. Here the npm module [xml2js](https://www.npmjs.com/package/xml2js) was used in ```"/transition.js"```.
