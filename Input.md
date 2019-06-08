@@ -2,7 +2,7 @@
 
 Gryphons memory structure consists of a JSON file. This is created by exporting a Case Model in Gryphon.
 
-
+[Gryphon](https://user-images.githubusercontent.com/32839252/59151356-ef0abe00-8a31-11e9-8048-c879c391f8da.PNG)
 
 This JSON file has the following structure:
 
