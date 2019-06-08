@@ -31,7 +31,7 @@ The Preconditions are all those Data Objects resulting of ```getDataInputs()``` 
 The Postconditions are all those Data Objects resulting of ```getDataOutputs()``` without being one of the results of  ```getDataInputs()```.
 
 ### Creating Arcs and Joins
-Since for every Precondition and Postcondition an arc from and to the certain place is needed. they to have to be created. The Problem is that two or more different states of one data class in the pre or postconditions should behave like a logic or condition. Therefore we need to check this and eventually implement a logical XOR-Join for some preconditions and XOR-Split for some postconditions. This contains creating an additional place, for each affected precondition an additional transition and arcs between them.
+Since for every Precondition and Postcondition an arc from and to the certain place is needed, they to have to be created. The Problem is that two or more different states of one data class in the pre or postconditions should behave like a logic "XOR" condition. Therefore we need to check the states and eventually implement a logical XOR-Join in the resulting petri net for some preconditions and XOR-Split for some postconditions. This contains creating an additional place, for each affected precondition an additional transition and arcs between them.
 
 ```getTransitions()``` calls for each of the before created transitions ```calculateArcs()```.
 ```calculateArcs()``` calls ```calculateIncomingArcs()``` and ```calculateOutgoingArcs()```.
