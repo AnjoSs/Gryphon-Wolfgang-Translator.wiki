@@ -34,3 +34,5 @@ The translator does not yet support the usage of bpmn elements other than regula
 Fragments for now may only consist of a, and only one, start event; a number of tasks; an end event and various data objects.
 Gatewys in the Fragment are not supported right now.
 So if you want your model to be translated, fragments might have to be simplified or changed.
+
+Also Fragments should not be allowed to be modelled using business waiting. Meaning during execution of a fragment it should not wait on state changes of data objects by an other fragment.
