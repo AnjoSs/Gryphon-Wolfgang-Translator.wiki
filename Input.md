@@ -28,3 +28,9 @@ Of special interest are the name, the dataclasses in the domainmodel and the fra
 
 ### XML in JSON
 In "fragments" and "dataclasses" models describing their structure are saved. These models are described in XML. This leads to the necessity of parsing it. To work with them, the npm module [xml2js](https://www.npmjs.com/package/xml2js) was used in the file ```"/transition.js"```.
+
+## Modelling Guidelines
+The translator does not yet support the usage of bpmn elements other than regular tasks. This functionality has to be added and improved in the function ```parseNextNode()``` in ```/transition.js```.
+Fragments for now may only consist of a, and only one, start event; a number of tasks; an end event and various data objects.
+Gatewys in the Fragment are not supported right now.
+So if you want your model to be translated, fragments might have to be simplified or changed.
