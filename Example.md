@@ -1,4 +1,4 @@
-#Input
+# Input
 
 As an example we will look at the process of creating an offer for a receiver we want to send a parcel. In the Process a parcel is taken and an offer is created for it. This offer is sent to the receiver. He can accept it, decline it or wait for until a time out occurs. Depending on this decision the parcel has to be removed from a processing batch an a new offer has to be created, or it can be sent as part of the batch to the receiver.
 
