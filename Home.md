@@ -18,5 +18,6 @@ The Wiki provides Information about:
 * the [Input](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Input) of the Translator
 * the handling of [Data Objects](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Data-Objects)
 * the handling of [Fragments](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Fragments)
-* the Output of the [Translator](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Output)
+* the [Output](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Output) of the Translator
+* and for illustration purposes an [Example](https://github.com/AnjoSs/Gryphon-Wolfgang-Translator/wiki/Example) will be given.
 
